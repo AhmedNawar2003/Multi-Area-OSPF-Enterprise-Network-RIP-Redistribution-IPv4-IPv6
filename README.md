@@ -1,5 +1,9 @@
 # Multi-Area OSPFv2 Enterprise Network with RIP Integration
 
+<img src="OSPF Assignment.png"
+     alt="Multi-Area OSPFv2 Enterprise Network with RIP Topology"
+     width="100%"/>
+
 ## 1. Project Overview
 
 This project is a comprehensive enterprise network lab designed to explore and implement advanced routing concepts using Cisco IOS routers in a simulated environment.
